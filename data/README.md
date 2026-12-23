@@ -1,7 +1,5 @@
-# Data for HH-03
+# Shared data
 
-- [sources.csv](sources.csv)
+Keep useful observations, reusable datasets and links to original sources here. Explain what the data represents and preserve attribution. [Data and licensing](../DATA_POLICY.md).
 
-[Manifest and digests](manifest.csv) · [Definitions, citations and limitations](../research/starting-point.md) · [Data policy](../DATA_POLICY.md)
-
-NASA UAP independent study team and AARO. Original annotations CC BY 4.0. Reports retain source terms.. The example uses only the data in this directory. Preserve these inputs for reproduction. Put independent additions in their own subdirectories, add their provenance to the manifest and explain how to use them.
+[Earlier observations](../research/gofast-sources.md) · [File credits](manifest.csv)
