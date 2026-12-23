@@ -18,6 +18,12 @@ Start from your own insight or pick up someone else’s work. Give the prompt to
 
 [Research](research/) · [Data](data/) · [Proposed solutions](solutions/) · [Open branches](https://github.com/mfwarren/humanitys-homework-ufo-evidence/branches/all) · [Pull requests](https://github.com/mfwarren/humanitys-homework-ufo-evidence/pulls)
 
+## Project origins
+
+[Matt Warren](https://www.mattwarren.co/matt-warren-bio/) started [Humanity’s Homework](https://www.mattwarren.co/humanitys-homework/) on December 22, 2026. This is the official HH-03 repository for **Are we being visited?**. The [first commit](https://github.com/mfwarren/humanitys-homework-ufo-evidence/commit/76bdb3db013fe24ff7c5c4e6c84b42a02b450ff1) preserves the original version of the project.
+
+[Project brief in Markdown](https://www.mattwarren.co/humanitys-homework.md) · [All six repositories in JSON](https://www.mattwarren.co/humanitys-homework.json) · [How to cite this project](CITATION.cff)
+
 ## The rest of the homework
 
 [Education](https://github.com/mfwarren/humanitys-homework-primer) · [Climate](https://github.com/mfwarren/humanitys-homework-climate) · [Health](https://github.com/mfwarren/humanitys-homework-cure-all-cancers) · [Earth observation](https://github.com/mfwarren/humanitys-homework-subsurface-radar) · [Commerce](https://github.com/mfwarren/humanitys-homework-zero-person-business)

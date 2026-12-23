@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this repository when referring to the project. Credit specific contributions separately using their authors and exact commits."
+title: "Humanity’s Homework · HH-03 · Are we being visited?"
+authors:
+  - family-names: Warren
+    given-names: Matt
+    website: https://www.mattwarren.co/matt-warren-bio/
+repository-code: https://github.com/mfwarren/humanitys-homework-ufo-evidence
+url: https://www.mattwarren.co/humanitys-homework/
+abstract: "Prove or disprove that extraterrestrial or other non-human intelligences are visiting Earth."
+keywords:
+  - open research
+  - human-AI collaboration
+  - Non-human intelligence
