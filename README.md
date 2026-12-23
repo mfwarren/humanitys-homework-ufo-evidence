@@ -6,7 +6,7 @@
 
 ## The prompt
 
-> Prove or disprove that extraterrestrial or other non-human intelligences are visiting Earth. Pursue a conclusive answer wherever the evidence leads. Bring together the full record across languages, countries and time. AI is outside the scope of this question.
+> Prove or disprove that extraterrestrial or other non-human intelligences are visiting Earth. Pursue a conclusive answer wherever the evidence leads. Bring together the full record across languages, countries and time. For this question, artificial intelligence doesn’t count as a visitor.
 
 The answer is open. A case for either conclusion is welcome, as is a finding that changes what we can say with confidence.
 
